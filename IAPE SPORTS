@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IAPE Sports</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #12006a; /* Fundo azul escuro */
+      color: white;
+    }
+
+    .header {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 20px;
+      position: relative;
+      background-color: #12006a;
+    }
+
+    .logo {
+      width: 60px;
+      margin-bottom: 15px;
+    }
+
+    .header-text {
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .header-sub {
+      font-size: 22px;
+      margin-top: 10px;
+    }
+
+    .header-strong {
+      font-size: 40px;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    .header-images {
+      position: absolute;
+      right: 20px;
+      top: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header-images img {
+      max-width: 120px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: #ddd;
+      border-radius: 15px;
+      width: 150px;
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <img src="logo.png" alt="Logo IAPE" class="logo">
+    <div class="header-text">IAPE SPORTS</div>
+    <div class="header-sub">É</div>
+    <div class="header-strong">FORÇA</div>
+
+    <div class="header-images">
+      <img src="jogador.png" alt="Jogador principal">
+      <img src="volei.png" alt="Jogador de vôlei">
+      <img src="basquete.png" alt="Jogador de basquete">
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <img src="time.png" alt="Time IAPE">
+    </div>
+    <div class="card"></div>
+    <div class="card"></div>
+  </div>
+
+</body>
+</html>
